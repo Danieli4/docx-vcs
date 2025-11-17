@@ -1,0 +1,12 @@
+# Python
+python/.venv/
+python/__pycache__/
+python/**/*.pyc
+python/docxvcs.egg-info/
+
+# Dotnet
+csharp/**/bin/
+csharp/**/obj/
+
+# General
+*.DS_Store
